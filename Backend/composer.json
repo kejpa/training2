@@ -10,7 +10,7 @@
         "phpmailer/phpmailer": "^7.1",
         "pragmarx/google2fa": "^9.0",
         "ramsey/uuid": "^4.9",
-        "slim/psr7": "^1.8",
+        "slim/psr7": "^1.9",
         "slim/slim": "^4.15",
         "vlucas/phpdotenv": "^5.6"
     },
